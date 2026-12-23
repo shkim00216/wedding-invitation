@@ -1,0 +1,134 @@
+@use '../abstracts/mixins' as *;
+
+blockquote,
+body,
+dd,
+dl,
+dt,
+fieldset,
+figure,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+html,
+iframe,
+legend,
+li,
+ol,
+p,
+pre,
+textarea,
+ul {
+  margin: 0;
+  padding: 0
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 100%;
+  font-weight: 400
+}
+
+select {
+  outline: none;
+  box-shadow: none;
+}
+
+ul,
+ol {
+  list-style: none
+}
+
+button,
+input,
+select,
+textarea {
+  margin: 0;
+  background: none;
+  outline: none;
+  box-shadow: none;
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+}
+
+a,
+a:hover,
+button {
+  outline: none;
+  box-shadow: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+html,
+body {
+  box-sizing: border-box;
+  //font-size:16px;
+  //line-height:1.4;
+}
+
+*,
+::after,
+::before {
+  box-sizing: border-box;
+}
+
+img,
+video {
+  height: auto;
+  max-width: 100%
+}
+
+iframe {
+  border: 0
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0
+}
+
+td,
+th {
+  padding: 0
+}
+
+html,
+body,
+* {
+  &::-webkit-scrollbar {
+    width: 16px;
+    height: 16px;
+
+    @include mediaQuery(768px) {
+      width: 14px;
+      height: 14px;
+    }
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background-color: #c1c1c1;
+    background-clip: padding-box;
+    border: 4px solid transparent;
+    border-radius: 8px;
+
+    @include mediaQuery(768px) {
+      border: 4px solid transparent;
+      border-radius: 7px;
+    }
+  }
+
+  &::-webkit-scrollbar-track {
+    background-color: #fafafa;
+    border: 1px solid #ddd;
+  }
+}

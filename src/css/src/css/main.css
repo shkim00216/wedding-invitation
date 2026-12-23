@@ -1,0 +1,153 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css");
+/*responsive mixin*/
+:root {
+  --primary---primary10: rgba(250, 253, 255, 1);
+  --primary---primary20: rgba(244, 251, 255, 1);
+  --primary---primary30: rgba(236, 247, 252, 1);
+  --primary---primary40: rgba(222, 241, 249, 1);
+  --primary---primary50: rgba(205, 237, 250, 1);
+  --primary---primary60: rgba(151, 214, 242, 1);
+  --primary---primary70: rgba(118, 196, 231, 1);
+  --primary---primary80: rgba(89, 183, 226, 1);
+  --primary---primary90: rgba(42, 124, 162, 1);
+  --primary---primary100: rgba(25, 97, 130, 1);
+  --black: rgba(0, 0, 0, 1);
+  --white: rgba(255, 255, 255, 1);
+  --grayscale---gray10: #FBFBFC;
+  --grayscale---gray20: #F5F6F7;
+  --grayscale---gray30: #ECEEEF;
+  --grayscale---gray40: #D9DDE0;
+  --grayscale---gray50: #B1BEC7;
+  --grayscale---gray60: #808D96;
+  --grayscale---gray70: #697278;
+  --grayscale---gray80: #55595B;
+  --grayscale---gray90: #323434;
+  --grayscale---gray100: #06161E;
+}
+@font-face {
+  font-family: "Pretendard Variable";
+  src: url("../../public/assets/fonts/PretendardVariable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+html, body, *, div, h1, h2, h3, h4, h5, h6, p, span, ul, ol, li, a, button, pre {
+  font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  line-height: 1.4;
+  /*
+      Use a value from 100 to 900
+      100 : Thin
+      200 : ExtraLight 
+      300 : Light
+      400 : Regular
+      500 : Medium
+      600 : SemiBold
+      700 : Bold
+      800 : ExtraBold
+      900 : Black
+  */
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  /*
+      Use a value from 62.5 to 100 
+      62.5 : extraCondensed, 
+      75 : Condensed, 
+      87.5 : SemiCondensed, 
+      100 : Normal
+  */
+}
+
+blockquote, body, dd, dl, dt, fieldset, figure, h1, h2, h3, h4, h5, h6, hr, html, iframe, legend, li, ol, p, pre, textarea, ul {
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-size: 100%;
+  font-weight: 400;
+}
+
+select {
+  outline: none;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+button, input, select, textarea {
+  margin: 0;
+  background: none;
+  outline: none;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  border: 0;
+  padding: 0;
+  border-radius: 0;
+}
+
+a, a:hover, button {
+  outline: none;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+html, body {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+*, ::after, ::before {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+}
+
+img, video {
+  height: auto;
+  max-width: 100%;
+}
+
+iframe {
+  border: 0;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+td, th {
+  padding: 0;
+}
+
+html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar {
+  width: 16px;
+  height: 16px;
+}
+@media (max-width: 768px) {
+  html::-webkit-scrollbar, body::-webkit-scrollbar, *::-webkit-scrollbar {
+    width: 14px;
+    height: 14px;
+  }
+}
+html::-webkit-scrollbar-thumb, body::-webkit-scrollbar-thumb, *::-webkit-scrollbar-thumb {
+  background-color: #c1c1c1;
+  background-clip: padding-box;
+  border: 4px solid transparent;
+  border-radius: 8px;
+}
+@media (max-width: 768px) {
+  html::-webkit-scrollbar-thumb, body::-webkit-scrollbar-thumb, *::-webkit-scrollbar-thumb {
+    border: 4px solid transparent;
+    border-radius: 7px;
+  }
+}
+html::-webkit-scrollbar-track, body::-webkit-scrollbar-track, *::-webkit-scrollbar-track {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+}
